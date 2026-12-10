@@ -13,11 +13,14 @@ cfg.COS_FREQ    = 1000;
 cfg.PLAY_AUDIO  = true;
 
 % Phase 2 Setting
-cfg.N_CHANNELS  = 8;               
+cfg.N_CHANNELS  = 10;               
 cfg.F_MIN       = 100;             
 cfg.F_MAX       = 7950;            
 cfg.SPACING     = 'log';           
 cfg.BP_ORDER    = 4;               
-cfg.LPF_CUTOFF  = 400;             
+cfg.LPF_CUTOFF  = 200;             
 cfg.LPF_ORDER   = 4;               
 cfg.SAVE_MAT    = true;            
+
+% Phase 3 Settings
+cfg.PHASE3_DIR  = 'output_phase3';  % Phase 3 outputs (*_ci_out.wav & Phase 3 plots)
